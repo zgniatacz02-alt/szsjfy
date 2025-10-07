@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nauka tworzenia stron — Strona główna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Strona główna">feniek studio</a>
+
+ 
+  <nav class="main-nav" aria-label="Główne menu">
+    <ul>
+      <li><a href="index.html" class="nav-link active">Strona główna</a></li>
+      <li><a href="nauka.html" class="nav-link">Nauka</a></li>
+      <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-controls">
+    <button id="theme-toggle" class="btn small" aria-pressed="false" title="Przełącz tryb ciemny/jasny">🌙</button>
+    <button id="menu-toggle" class="btn small mobile-only" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </div>
+</div>
+
+<!-- mobile menu -->
+<div id="mobile-menu" class="mobile-menu" hidden>
+  <ul>
+    <li><a href="index.html">Strona główna</a></li>
+    <li><a href="nauka.html">Nauka</a></li>
+    <li><a href="kontakt.html">Kontakt</a></li>
+  </ul>
+</div>
+ 
+
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1 class="typing" data-text="Nauka tworzenia stron — prosto. Przyjemnie. Feniek.">Nauka tworzenia stron — prosto. Przyjemnie.</h1>
+        <p class="lead">Podstawowa nauka programowania ston</p>
+        <div class="hero-cta">
+          <a class="btn" href="nauka.html">Zacznij naukę</a>
+          <a class="btn ghost" href="kontakt.html">Napisz do mnie</a>
+        </div>
+      </div>
+
+ 
+  <div class="hero-right card reveal">
+    <h3>Co prezentujemy</h3>
+    <ul>
+      <li>Przejrzyste przykłady HTML / CSS / JS</li>
+      <li>Interakcje — bez frameworków</li>
+      <li>Gotowe pliki do oddania nauczycielowi</li>
+    </ul>
+    <div class="small">Autor projektu: <strong>Szymon k. i Wiktor K.</strong></div>
+  </div>
+</section>
+
+<section class="features container">
+  <h2 class="section-title reveal">Funkcje projektu</h2>
+  <div class="cards">
+    <article class="card reveal">
+      <h4>Tryb ciemny / jasny</h4>
+      <p>Przełączaj przyciskiem w nagłówku — ustawienie pamiętane w localStorage.</p>
+    </article>
+
+    <article class="card reveal">
+      <h4>Efekt pisania</h4>
+      <p>Animacja „typing” w nagłówku — wygląda fajnie i nie jest trudna do zrobienia.</p>
+    </article>
+
+    <article class="card reveal">
+      <h4>Scroll animations</h4>
+      <p>Elementy pojawiają się ładnie dzięki Intersection Observer API.</p>
+    </article>
+  </div>
+</section>
+
+<section class="example container reveal">
+  <h2 class="section-title">Krótki przykład JavaScript</h2>
+  <pre class="code">
+ 
+
+<code>// Przykład funkcji kopiuj do schowka
+function copyToClipboard(text) {
+navigator.clipboard?.writeText(text).then(() => alert('Skopiowano!'));
+} </code> </pre> <button class="btn" id="copy-example">Kopiuj przykład</button> </section>
+
+  </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Projekt szkolny • © <span id="year"></span> <strong>Szymon K. i Wiktor K.</strong></p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

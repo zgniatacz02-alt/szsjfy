@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontakt | Tworzenie stron</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">feniek studio</a>
+
+ 
+  <nav class="main-nav" aria-label="Główne menu">
+    <ul>
+      <li><a href="index.html" class="nav-link">Strona główna</a></li>
+      <li><a href="nauka.html" class="nav-link">Nauka</a></li>
+      <li><a href="kontakt.html" class="nav-link active">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-controls">
+    <button id="theme-toggle-3" class="btn small" aria-pressed="false" title="Przełącz tryb ciemny/jasny">🌙</button>
+  </div>
+</div>
+ 
+
+  </header>
+
+  <main>
+    <section class="container contact-form reveal">
+      <h1>Kontakt</h1>
+      <p>Masz pytanie? Napisz — to tylko demo, więc wiadomość nie zostanie wysłana na serwer (zamiast tego pokażę komunikat).</p>
+
+ 
+  <form id="contactForm" novalidate>
+    <label>
+      Twoje imię
+      <input id="name" type="text" placeholder="Imię" required />
+    </label>
+
+    <label>
+      E-mail
+      <input id="email" type="email" placeholder="email@domena.pl" required />
+    </label>
+
+    <label>
+      Wiadomość
+      <textarea id="message" placeholder="Wiadomość..." required></textarea>
+    </label>
+
+    <div class="form-actions">
+      <button type="submit" class="btn">Wyślij</button>
+      <button type="reset" class="btn ghost">Wyczyść</button>
+    </div>
+
+    <p id="form-status" class="form-status" aria-live="polite"></p>
+  </form>
+</section>
+ 
+
+  </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Projekt szkolny • © <span id="year"></span> <strong>Szymon K. i Wiktor K.</strong></p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

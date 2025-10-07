@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nauka | Tworzenie stron</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">feniek studio</a>
+
+ 
+  <nav class="main-nav" aria-label="Główne menu">
+    <ul>
+      <li><a href="index.html" class="nav-link">Strona główna</a></li>
+      <li><a href="nauka.html" class="nav-link active">Nauka</a></li>
+      <li><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <div class="header-controls">
+    <button id="theme-toggle-2" class="btn small" aria-pressed="false" title="Przełącz tryb ciemny/jasny">🌙</button>
+  </div>
+</div>
+ 
+
+  </header>
+
+  <main>
+    <section class="container content reveal">
+      <h1>Nauka tworzenia stron</h1>
+      <p>Tu masz krótkie, praktyczne wyjaśnienia i fragmenty kodu. Skopiuj, poeksperymentuj i zmieniaj — to najlepszy sposób nauki.</p>
+
+ 
+  <div class="cards">
+    <div class="card reveal">
+      <h3>HTML — szkielet</h3>
+      <pre class="code"><code>&lt;header&gt;&lt;h1&gt;Tytuł&lt;/h1&gt;&lt;/header&gt;</code></pre>
+      <button class="btn copy-btn" data-copy="&lt;header&gt;&lt;h1&gt;Tytuł&lt;/h1&gt;&lt;/header&gt;">Kopiuj</button>
+    </div>
+
+    <div class="card reveal">
+      <h3>CSS — styl</h3>
+      <pre class="code"><code>body { font-family: sans-serif; background: #f5f5f5; }</code></pre>
+      <button class="btn copy-btn" data-copy="body { font-family: sans-serif; background: #f5f5f5; }">Kopiuj</button>
+    </div>
+
+    <div class="card reveal">
+      <h3>JS — interakcja</h3>
+      <pre class="code"><code>document.querySelector('button').addEventListener('click', ()=> alert('Hej'));</code></pre>
+      <button class="btn copy-btn" data-copy="document.querySelector('button').addEventListener('click', ()=> alert('Hej'));">Kopiuj</button>
+    </div>
+
+<div class="card reveal">
+  <h3>HTML – lista</h3>
+  <pre class="code"><code>&lt;ul&gt;
+  &lt;li&gt;Pierwszy&lt;/li&gt;
+  &lt;li&gt;Drugi&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+  <button class="btn copy-btn" data-copy="&lt;ul&gt;\n  &lt;li&gt;Pierwszy&lt;/li&gt;\n  &lt;li&gt;Drugi&lt;/li&gt;\n&lt;/ul&gt;">Kopiuj</button>
+</div>
+
+<div class="card reveal">
+  <h3>CSS – kolory i tło</h3>
+  <pre class="code"><code>body {
+  background-color: #f0f0f0;
+  color: #222;
+}
+h1 {
+  color: #0066ff;
+}</code></pre>
+  <button class="btn copy-btn" data-copy="body {\n  background-color: #f0f0f0;\n  color: #222;\n}\nh1 {\n  color: #0066ff;\n}">Kopiuj</button>
+</div>
+
+<div class="card reveal">
+  <h3>JavaScript – alert</h3>
+  <pre class="code"><code>document.querySelector('button').addEventListener('click', function() {
+  alert('Hej, kliknąłeś przycisk!');
+});</code></pre>
+  <button class="btn copy-btn" data-copy="document.querySelector('button').addEventListener('click', function() {\n  alert('Hej, kliknąłeś przycisk!');\n});">Kopiuj</button>
+</div>
+
+<div class="card reveal">
+  <h3>JavaScript – zmiana tekstu</h3>
+  <pre class="code"><code>const p = document.querySelector('p');
+p.textContent = 'Tekst został zmieniony po kliknięciu';</code></pre>
+  <button class="btn copy-btn" data-copy="const p = document.querySelector('p');\np.textContent = 'Tekst został zmieniony po kliknięciu';">Kopiuj</button>
+</div>
+
+<div class="card reveal">
+  <h3>HTML + CSS – prosty przycisk</h3>
+  <pre class="code"><code>&lt;button class="btn"&gt;Kliknij mnie&lt;/button&gt;
+
+.btn {
+  background-color: #0066ff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+}</code></pre>
+  <button class="btn copy-btn" data-copy="&lt;button class=&quot;btn&quot;&gt;Kliknij mnie&lt;/button&gt;\n\n.btn {\n  background-color: #0066ff;\n  color: white;\n  padding: 10px 16px;\n  border-radius: 8px;\n}">Kopiuj</button>
+</div>
+
+
+  </div>
+</section>
+
+<section class="container tips reveal">
+  <h2>Małe tipy</h2>
+  <ul>
+    <li>Używaj semantic HTML (header, nav, main, footer).</li>
+    <li>Testuj responsywność — zmniejszaj okno przeglądarki.</li>
+    <li>Debuguj w konsoli — często tam znajdziesz podpowiedź.</li>
+  </ul>
+</section>
+ 
+
+  </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Projekt szkolny • © <span id="year"></span> <strong>Szymon K. i Wiktor K.</strong></p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
